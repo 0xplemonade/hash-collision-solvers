@@ -8861,7 +8861,7 @@ int main(int argc, char **argv) {
     }
 
     int demo_bits = 8;
-    const char *out_path = "/tmp/r6_v16_final/live_v16_dp_collision.json";
+    const char *out_path = "live_v16_dp_collision.json";
     if (argc >= 2 && strcmp(argv[1], "--demo-prefix") == 0) {
         if (argc >= 3) demo_bits = atoi(argv[2]);
         if (argc >= 4) out_path = argv[3];

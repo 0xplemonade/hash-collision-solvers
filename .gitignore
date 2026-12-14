@@ -1,6 +1,7 @@
 sha3-256-r5/r5_dickson_smash
 sha3-256-r6/sha3_r6_solver
 sha3-256-r6/sha3_r6_solver_freestanding
+sha3-256-r6/live_v16_dp_collision.json
 poseidon-orchard/pallas_collide
 __pycache__/
 *.pyc
