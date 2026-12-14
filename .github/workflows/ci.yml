@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify-solvers:
+    name: Build & Verify SHA3-R5, SHA3-R6, and Poseidon-Orchard Solvers
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Verify SHA3-256 R=5 Dickson solver & concrete collisions
+        run: make -C sha3-256-r5 verify
+
+      - name: Verify SHA3-256 R=6 solver (--full-check, live --demo-prefix 8, freestanding <= 1 MiB ELF)
+        run: |
+          make -C sha3-256-r6 test freestanding
+          size sha3-256-r6/sha3_r6_solver_freestanding
+
+      - name: Verify Poseidon-Orchard C++20 OpenMP solver & concrete 255-bit Pallas collisions
+        run: make -C poseidon-orchard verify
