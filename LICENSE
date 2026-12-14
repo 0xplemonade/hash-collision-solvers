@@ -1,0 +1,33 @@
+MIT License
+
+Copyright (c) 2026 0xplemonade
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Third-party attributions:
+- CaDiCaL (fetched by scripts/fetch-deps.sh, not vendored): MIT License,
+  Armin Biere et al. (https://github.com/arminbiere/cadical).
+- tests/ww_ref/: unmodified reference files from cadical-sha256 (MIT License,
+  commit 7534d9e, Alamgir, Nejati, Bright) used solely for differential testing
+  of the word-wise decision engine.
+- espresso-logic (optionally fetched by scripts/fetch-deps.sh): MIT License.
+- Saeed Nejati's collision encoder (optionally fetched by scripts/fetch-deps.sh,
+  not vendored): nahiyan/cryptanalysis.

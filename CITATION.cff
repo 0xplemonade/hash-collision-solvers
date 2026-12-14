@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "hash-collision-solvers: Standalone SHA3-256 (R=5, R=6) and Poseidon-Orchard Collision Solvers"
+message: "If these solvers help your research, please mention 0xplemonade/hash-collision-solvers and 0xplemonade/shaman in your report, write-up, or paper."
+type: software
+authors:
+  - alias: "0xplemonade"
+repository-code: "https://github.com/0xplemonade/hash-collision-solvers"
+url: "https://github.com/0xplemonade/hash-collision-solvers"
+license: MIT
+keywords:
+  - sha3
+  - keccak
+  - poseidon
+  - orchard
+  - pallas
+  - cryptanalysis
+  - collision-search

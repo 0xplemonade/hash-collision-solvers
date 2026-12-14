@@ -1,0 +1,51 @@
+{
+  "space_label": "antigravity sha3-256-r5 fresh v1",
+  "space_params": {
+    "c_idx": 3,
+    "j_idx": 10,
+    "df_orig": 47,
+    "df_deg2": 27,
+    "n_in": 26,
+    "n_out": 20
+  },
+  "cosets_scanned": 2048,
+  "pairs_scanned": 137438953472,
+  "wall_seconds_14cores": 5.576,
+  "collisions": [
+    {
+      "coset": 1532,
+      "u_hex": "0x00db8814",
+      "msg1_hex": "c673090fa8e3d3772921a9a43c8e64df237ead2d7fb4b1cbbd7b18fbe0b5ab803ff498ad726fb51b1520d80a3ce8cf05415f27462b03b73ecd3cbf1c5705e122d31ad451b712203f5f0ce61e9354c8f093872a4616a4181bcde7c911403f900e8cfe4c0ca1d50e3ade4248d0f596e9ee6e707a4479b8ff85e7a99032c8d1e879d293e222af2046",
+      "msg2_hex": "9bff698cd0def0978fb6dd72b3f218a5ef4847e775dbf058e2396fff1ac2d02cbed7e3f48c84aca7bb607417d057a61fd742d6fd15021bf1ba4537acd411fd989deb1f6a394025d23a225a8467a0629e8ff97445d9b5e3cd97dacbebf4c2dfdc20b83a51f5c164074249b841fab61f36482dcf8f48f0f4c86854ef7a60d431dd3b25f4c1447041",
+      "msg_len_bytes": 135,
+      "sha3_256_r5_digest_hex": "23fa092b6e61f6642b87af3f776316806f47159fb8755358c1a3228ff7a75209",
+      "verified_against_official_verifier": true
+    },
+    {
+      "coset": 1287,
+      "u_hex": "0x00042c26",
+      "msg1_hex": "23bc511cd62f302f41b34f263ccf38b5370d678f3dc8ebc8af311fca08109422f2d17bfba88ea5a6fd3b38a75b1cea17510333a93d923b97162d775115057d34c1d225ed190065dc062ae3814790385f8f032805f0678bc54dbf0fb95ad29fbcbcba2ac8adf2ad7b6a4fa866def71b37cc245e0024b0ac2c08aca2526fd571e5536ab391797900",
+      "msg2_hex": "7e30319fae1213cfe7243bf0b3b344cffb3b8d4537a7aa5bf07368cef267ef8e73f200a25665bc1a537b94bab7a3830dc71ec212039397586154ffe19611618e8f23eed69752603163045f1bb3649231937d76063f76701317820d43ee2fd06e10fc5c95f9e6c746f64458f7d1d7edefea79ebcb15f8a7618751dd1ac7d0a841badca572922907",
+      "msg_len_bytes": 135,
+      "sha3_256_r5_digest_hex": "e154eeeee8193852937b00ebc2a56d473e02b2f41c019563ec48f6ac2ddb001b",
+      "verified_against_official_verifier": true
+    }
+  ],
+  "dickson_mode14_ops_per_pair": 0.05126,
+  "dickson_stop18_ops_per_pair": 0.04603,
+  "shaman_r5_trail": {
+    "status": "SAT",
+    "solver": "keccak_shaman_cadical_3.1.0",
+    "r_trail": 3,
+    "t_solve": 0.0605755,
+    "w1_min": 127,
+    "round_weights": [
+      24,
+      19,
+      0
+    ],
+    "total_weight": 43,
+    "last2_hull_weight": 13.2186,
+    "hull_total_weight": 37.2186
+  }
+}

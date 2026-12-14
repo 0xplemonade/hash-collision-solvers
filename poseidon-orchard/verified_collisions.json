@@ -1,0 +1,58 @@
+{
+  "verified_collisions": [
+    {
+      "target_profile": "poseidon-orchard-r0-prefix-v1",
+      "partial_rounds": 0,
+      "total_rounds": 8,
+      "degree": "5^6",
+      "bypass_line": "L^(0)",
+      "input_1": {
+        "nk_hex": "0x3ed",
+        "rho_hex": "0x7d6",
+        "message_64B_le_hex": "ed03000000000000000000000000000000000000000000000000000000000000d607000000000000000000000000000000000000000000000000000000000000"
+      },
+      "input_2": {
+        "nk_hex": "0x125228d009eeee7b575c23b793e864f49874210c4d2a0c234056c11da35f7ca8",
+        "rho_hex": "0x32c7ddc84222a930f25da2d604699a8c1012664634f735a1bdc69cba3d0ffa87",
+        "T2_hex": "0x3fbb5c83744a751ae0f28fe30c0246d1cc065409cead71600e6574f1485ff7d0",
+        "message_64B_le_hex": "a87c5fa31dc15640230c2a4d0c217498f464e893b7235c577beeee09d028521287fa0f3dba9cc6bda135f734466612108c9a6904d6a25df230a92242c8ddc732"
+      },
+      "digest_32B_le_hex": "d0f548f5a8baa49f19f859a2c60521a01699abcfbd990cf20185fe3e84278300",
+      "digest_int_hex": "0x8327843efe8501f20c99bdcfab9916a02105c6a259f8199fa4baa8f548f5d0",
+      "verified_by_official_upstream_poseidon_digest": true,
+      "solver_meta": {
+        "total_wall_s": 75.63,
+        "frob_s": 23.022,
+        "gcd_s": 3.467,
+        "ntt_butterflies": 338370048
+      }
+    },
+    {
+      "target_profile": "poseidon-orchard-r1-prefix-v1",
+      "partial_rounds": 1,
+      "total_rounds": 9,
+      "degree": "5^7",
+      "bypass_line": "L^(0)",
+      "input_1": {
+        "nk_hex": "0x44c",
+        "rho_hex": "0x835",
+        "message_64B_le_hex": "4c040000000000000000000000000000000000000000000000000000000000003508000000000000000000000000000000000000000000000000000000000000"
+      },
+      "input_2": {
+        "nk_hex": "0x19973d8a73531dcf54a4816efd00dbbbc6da7bb2e694aa8f8a6729cb9fcc277",
+        "rho_hex": "0x395f8bf8d1e22e59e33765783deb3c410297beb30f823db00271e550598f0b3c",
+        "T2_hex": "0x3b3bbdc92ade1c98b2e19b2f3f83b1da483c628fe76d0e20b600fdd8c9319a6b",
+        "message_64B_le_hex": "77c2fcb99c72a6f8a84a692ebba76dbcbb0dd0ef16484af5dc3135a7d87399013c0b8f5950e57102b03d820fb3be9702413ceb3d786537e3592ee2d1f88b5f39"
+      },
+      "digest_32B_le_hex": "096c151bcc2499466905d014d6dbbc4a55358f9533e8c179101e34d0e77f6506",
+      "digest_int_hex": "0x6657fe7d0341e1079c1e833958f35554abcdbd614d00569469924cc1b156c09",
+      "verified_by_official_upstream_poseidon_digest": true,
+      "solver_meta": {
+        "total_wall_s": 107.468,
+        "frob_s": 85.132,
+        "gcd_s": 20.551,
+        "ntt_butterflies": 3147111936
+      }
+    }
+  ]
+}
